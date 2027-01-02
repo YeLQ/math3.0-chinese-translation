@@ -3745,6 +3745,91 @@
     180,
     180
    ]
+  },
+  {
+   "code": "F3",
+   "title": "集合论",
+   "slug": "set-theory",
+   "url": "/math3-zh-cn/read/f3/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "F",
+   "shelf_name": "基础",
+   "pages_planned": 350,
+   "needs": [
+    "F1"
+   ],
+   "cover": "/math3-zh-cn/read/f3/cover.svg",
+   "cover_html": "<span class=\"cover shelf-F cloth-F3\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/f3/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">F3</span><span class=\"cover-title\">集合论</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "数学中的每个对象都可以由少数几条公理从集合出发构造出来，本卷展示这一过程。你将学会用序数越过无穷来计数，用基数比较无穷的大小，并判断一个证明何时用到了选择公理。",
+   "first": "/math3-zh-cn/read/f3/f3-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 悖论与 ZFC 公理",
+     "url": "/math3-zh-cn/read/f3/paradoxes-axioms/"
+    },
+    {
+     "num": 2,
+     "title": "2 ZFC 中的关系、函数与自然数",
+     "url": "/math3-zh-cn/read/f3/relations-naturals/"
+    },
+    {
+     "num": 3,
+     "title": "3 良序与序数",
+     "url": "/math3-zh-cn/read/f3/well-orders-ordinals/"
+    },
+    {
+     "num": 4,
+     "title": "4 超限归纳法与超限递归",
+     "url": "/math3-zh-cn/read/f3/transfinite-recursion/"
+    },
+    {
+     "num": 5,
+     "title": "5 序数算术与康托尔范式",
+     "url": "/math3-zh-cn/read/f3/ordinal-arithmetic/"
+    },
+    {
+     "num": 6,
+     "title": "6 基数以及乘积与并集的基数",
+     "url": "/math3-zh-cn/read/f3/cardinals/"
+    },
+    {
+     "num": 7,
+     "title": "7 选择公理、佐恩引理与良序定理",
+     "url": "/math3-zh-cn/read/f3/axiom-of-choice/"
+    },
+    {
+     "num": 8,
+     "title": "8 共尾性、正则基数与柯尼希定理",
+     "url": "/math3-zh-cn/read/f3/cofinality-konig/"
+    },
+    {
+     "num": 9,
+     "title": "9 滤子、超滤子、闭无界集与福多尔引理",
+     "url": "/math3-zh-cn/read/f3/filters-clubs/"
+    },
+    {
+     "num": 10,
+     "title": "10 累积层次与反射原理",
+     "url": "/math3-zh-cn/read/f3/cumulative-hierarchy/"
+    },
+    {
+     "num": 11,
+     "title": "11 Lean 中的集合：类型、Set、Cardinal、Ordinal 与 ZFSet",
+     "url": "/math3-zh-cn/read/f3/sets-in-lean/"
+    }
+   ],
+   "files": {},
+   "figures": 90,
+   "pages": 44,
+   "translated": [
+    153,
+    153
+   ]
   }
  ],
  "next": [
