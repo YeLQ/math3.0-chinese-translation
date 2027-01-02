@@ -3372,7 +3372,7 @@
    ],
    "cover": "/math3-zh-cn/read/a6/cover.svg",
    "cover_html": "<span class=\"cover shelf-A cloth-A6\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/a6/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">A6</span><span class=\"cover-title\">模</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
-   "blurb": "模是环上的向量空间。本卷给出后续所有代数都要用到的构造：张量积、Hom、正合列、投射模与平坦模。它以半单环的分类结束，这是有限群表示背后的代数。",
+   "blurb": "模是环上的向量空间。本卷建立后续所有代数都会用到的构造：张量积、Hom、正合列、投射模与平坦模，最终完成半单环的分类，这正是有限群表示背后的代数。",
    "first": "/math3-zh-cn/read/a6/a6-how-to-use/",
    "written": [
     {
