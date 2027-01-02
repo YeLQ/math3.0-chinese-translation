@@ -3,15 +3,15 @@
 Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（译者：[叶卢庆](https://github.com/YeLQ)），逐步更新。欢迎在每页底部评论区写下读书感悟或指正，或通过 [Issues](https://github.com/YeLQ/math3-zh-cn/issues) 提出修改意见。
 
 - 原作者：Duc-Tam Nguyen（Math 3.0，内容源码：[tamnd/math3-handbook](https://github.com/tamnd/math3-handbook)）
-- 译本基于原书版本：v0.1.54（2026-12-24 发布）
+- 译本基于原书版本：各卷对应 v0.1.54 至 v0.1.98（具体版本号见下表文件名与下载链接）
 - 译者：[叶卢庆](https://github.com/YeLQ)
 - 许可：CC BY-NC-SA 4.0（署名—非商业性使用—相同方式共享 4.0 国际），全文见 [LICENSE](LICENSE)
 - 本仓库含官方规范网页版（`docs/`）；PDF / EPUB 通过 [GitHub Releases](https://github.com/YeLQ/math3-zh-cn/releases/latest) 发布（下载链接见下表）；术语与修订记录见 [术语表.md](术语表.md)、[errata.md](errata.md)
 
 - 原项目：[tamnd/math3-handbook](https://github.com/tamnd/math3-handbook)
-- 中文译文由 AI（DeepSeek 系列模型）辅助翻译；全部 40 册已完成审校优化：学校卷 S1-S24 与 F1、T1、A2-A3、D1-D2、P1、N4 由 Gemini 4 Neon (High) 审校，A1、N1、N2 由 DeepSeek V4 Pro 审校，A4、A5、A6、N3、N5 由 Qwen 4 Max 审校。
+- 中文译文由 AI（DeepSeek 系列模型与 kimi k3.1 pro）辅助翻译；已审校优化 40 册：学校卷 S1-S24 与 F1、T1、A2-A3、D1-D2、P1、N4 由 Gemini 4 Neon (High) 审校，A1、N1、N2 由 DeepSeek V4 Pro 审校，A4、A5、N3、N5 由 Qwen 4 Max 审校，A6 由 Qwen 4 Max、Gemini 4 Neon (High) 共同审校。
 - 本书译文采用与原书一致的许可：CC BY-NC-SA 4.0。
-- 版本：0.1.54（对应原书 v0.1.54）。
+- 版本：按卷标注（v0.1.54 / v0.1.98，对应各自所基于的原书版本）。
 
 ## 在线网页版
 
@@ -70,7 +70,7 @@ Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（
 | A3 | 群 | [A3-groups-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.54/A3-groups-0.1.54-zh-cn.pdf) | [A3-groups-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.54/A3-groups-0.1.54-zh-cn.epub) |
 | A4 | 环 | [A4-rings-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.54/A4-rings-0.1.54-zh-cn.pdf) | [A4-rings-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.54/A4-rings-0.1.54-zh-cn.epub) |
 | A5 | 伽罗瓦理论 | [A5-galois-theory-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.54/A5-galois-theory-0.1.54-zh-cn.pdf) | [A5-galois-theory-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.54/A5-galois-theory-0.1.54-zh-cn.epub) |
-| A6 | 模 | [A6-modules-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.54/A6-modules-0.1.54-zh-cn.pdf) | [A6-modules-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.54/A6-modules-0.1.54-zh-cn.epub) |
+| A6 | 模 | [A6-modules-0.1.98-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.98/A6-modules-0.1.98-zh-cn.pdf) | [A6-modules-0.1.98-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.98/A6-modules-0.1.98-zh-cn.epub) |
 
 ## N 系列（分析）
 
