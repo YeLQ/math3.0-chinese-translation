@@ -9,7 +9,7 @@ Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（
 - 本仓库含官方规范网页版（`docs/`）；PDF / EPUB 通过 [GitHub Releases](https://github.com/YeLQ/math3-zh-cn/releases/latest) 发布（下载链接见下表）；术语与修订记录见 [术语表.md](术语表.md)、[errata.md](errata.md)
 
 - 原项目：[tamnd/math3-handbook](https://github.com/tamnd/math3-handbook)
-- 中文译文由 AI（DeepSeek 系列模型与 kimi k3.1 pro）辅助翻译；已审校优化 40 册：学校卷 S1-S24 与 F1、T1、A2-A3、D1-D2、P1、N4 由 Gemini 4 Neon (High) 审校，A1、N1、N2 由 DeepSeek V4 Pro 审校，A4、A5、N3、N5 由 Qwen 4 Max 审校，A6 由 Qwen 4 Max、Gemini 4 Neon (High) 共同审校。
+- 中文译文由 AI（DeepSeek 系列模型、kimi k3.1 pro 与 Gemini 4 Neon (High)）辅助翻译；已完成审校优化 40 册：学校卷 S1-S24 与 F1、T1、A2-A3、D1-D2、P1、N4 由 Gemini 4 Neon (High) 审校，A1、N1、N2 由 DeepSeek V4 Pro 审校，A4、A5、N3、N5 由 Qwen 4 Max 审校，A6 由 Qwen 4 Max、Gemini 4 Neon (High) 共同审校；F3 由 Gemini 4 Neon (High) 直接翻译。
 - 本书译文采用与原书一致的许可：CC BY-NC-SA 4.0。
 - 版本：按卷标注（v0.1.54 / v0.1.98，对应各自所基于的原书版本）。
 
@@ -18,12 +18,12 @@ Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（
 使用 [Math 3.0](https://math3.tamnd.com/) 官方工具 `mhb site pages` 生成的中文网页版（与官方站点同一套阅读器，KaTeX 排版、深浅色切换、目录与检索）：
 
 - 在线阅读入口：[https://yelq.github.io/math3-zh-cn/](https://yelq.github.io/math3-zh-cn/)
-- 已收录：S 系列 S1–S24、F 系列 F1、A 系列 A1–A6、N 系列 N1–N6、T 系列 T1、D 系列 D1–D2、P 系列 P1；每册首页提供 PDF / EPUB 下载按钮，页面无草稿提示；每个书页底部有评论区（giscus + GitHub Discussions）
+- 已收录：S 系列 S1–S24、F 系列 F1–F3、A 系列 A1–A6、N 系列 N1–N6、T 系列 T1、D 系列 D1–D2、P 系列 P1；每册首页提供 PDF / EPUB 下载按钮，页面无草稿提示；每个书页底部有评论区（giscus + GitHub Discussions）
 
 ## 目录
 
 - `docs/`：中文网页版（GitHub Pages）；在线阅读：https://yelq.github.io/math3-zh-cn/
-- [GitHub Releases](https://github.com/YeLQ/math3-zh-cn/releases/latest)：PDF / EPUB 下载（41 册，共 82 个附件）
+- [GitHub Releases](https://github.com/YeLQ/math3-zh-cn/releases/latest)：PDF / EPUB 下载（42 册，共 84 个附件）
 - [errata.md](errata.md)：勘误与修订记录；[术语表.md](术语表.md)；[LICENSE](LICENSE)
 
 ## S 系列（学校卷 24 册）
@@ -60,6 +60,7 @@ Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（
 | 卷 | 书名 | PDF | EPUB |
 |---|---|---|---|
 | F1 | 证明 | [F1-proofs-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.54/F1-proofs-0.1.54-zh-cn.pdf) | [F1-proofs-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.54/F1-proofs-0.1.54-zh-cn.epub) |
+| F3 | 集合论 | [F3-set-theory-0.1.98-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.98/F3-set-theory-0.1.98-zh-cn.pdf) | [F3-set-theory-0.1.98-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/download/v0.1.98/F3-set-theory-0.1.98-zh-cn.epub) |
 
 ## A 系列（代数）
 

@@ -180,3 +180,9 @@
 - **版本与版权页**：A6 升版至 `0.1.98`（与上游最新 Release 对齐），版权页审校优化名单更新为 `Qwen 4 Max、Gemini 4 Neon (High)`。
 - **校验与发布**：`style_check` 0、`refs_check` 72/72、`m3_finalize` 174 文件 0 错、`mhb figs --force` 129+23 图 0 失败、`mhb check` ×2 0/0、PDF 447 页（0 NUL / Missing character 0）、PreTeXt ALL CHECKS PASSED（931 编号）、知识库 ID 57 构建通过、`m3_webcheck` 932 查 931 一致（1 处前置图已知）、Release `v0.1.98` 已上线 A6 PDF/EPUB、官方规范网页版已推送（commit `4de1e388559f`，全站 2,154 页 0 faults / CSP 0 faults）。
 - **上游英文原书勘误追评（A6，已提交 GitHub Issue #4105）**：反馈 6 处轻微表述/排版瑕疵（`05-tensor-modules/solutions.md:24` 未定义 $J$、`05-tensor-modules/07-tnsm-fields.md:85` 第 8 步缺循环缩进符 `|`、`09-length-krull-schmidt/02-flen-rings.md:33` 漏写 right、`03-projective-modules/exercises.md:73` 与 `07-proj-resolutions.md:91` 方向词 after、`12-jacobson-radical/notes.md:15` 应为不可分解投射模、`02-exact-sequences/06-exsq-index.md:41,57` 乘序前后不一致）。追评链接：https://github.com/tamnd/math3-handbook/issues/4105#issuecomment-8311132111 。
+
+## 2027-01-03 F3《集合论》新卷翻译发布（v0.1.98，Gemini 4 Neon (High)）
+
+- **上游同步**：对齐 `tamnd/math3-handbook` 最新 Release `v0.1.98` 及 `main` HEAD `90b7cc16e83ab235427cecaffdc5b5403c21131d`（同步 6 个更新正文文件与 17 个更新图文件，同步后 0 差异）。
+- **翻译内容**：全部 141 个 md（11 章 + 前言 + 附录）、1 卷 + 11 章 yaml、79 个注册表概念术语、34 个图标签 sidecar（97 个唯一标签，重画 90+34 张中文图）、37 条新增参考文献中文评语（`refs.yaml` 增至 1,470 条，57/57 全覆盖）；`credits.yaml` 记 `model: Gemini 4 Neon (High)`。
+- **校验与发布**：`m3_finalize` 141/141 0 错、`style_check` 0、`refs_check` 57/57、`mhb check` ×2 0/0（F1 回归 0/0）、PDF 358 页（0 NUL / Missing character 0）、PreTeXt ALL CHECKS PASSED（659 编号，34 张中文图）、知识库教材 ID 61（F 系列 folder_id=3）构建通过、`m3_webcheck` 660 查 659 一致（1 处前置图已知）、Release `v0.1.98` 已上线 PDF/EPUB、官方网页上线（commit `76e464601d4d`，全站 2,198 页 0 faults / CSP 0 faults）。
